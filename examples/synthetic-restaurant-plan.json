@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "record_id": "restaurant-portion",
+  "stage": "plan",
+  "problem": {
+    "audience": "Independent restaurant content creators",
+    "situation": "Designing a teaching example for a food close-up",
+    "question": "What does a diner actually get?",
+    "value": "Show the complete portion, one visible preparation detail and genuine information about how to order",
+    "limits": "No genuine restaurant case or verified price, visit, sales or comparison numbers",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 20,
+    "max_clip_seconds": 15,
+    "limit_basis": "official_reference"
+  },
+  "evidence": [
+    {
+      "id": "teaching-props",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "Synthetic fixture; no actual media or external resource",
+      "observation": "Planned generic props only, not a recorded fact",
+      "rights": "pending",
+      "rights_note": "No media created; rights must be checked before rendering"
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-advice",
+      "kind": "advice",
+      "text": "Show the complete portion, one visible preparation detail and genuine information about how to order",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 10,
+      "shots": [
+        {
+          "id": "shot-1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "Illustrate a dish close-up with the rim outside the frame",
+          "camera": "stable detail or over-shoulder",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Illustrative example; not a real restaurant review",
+          "voice_en": "A close-up looks good. But can I tell what I’m paying for?",
+          "voice_zh": "特写看着很诱人，但我能看出花钱能买到什么吗？",
+          "caption_en": "A close-up looks good. But can I tell what I’m paying for?",
+          "caption_zh": "特写看着很诱人，但我能看出花钱能买到什么吗？"
+        },
+        {
+          "id": "shot-2",
+          "start_s": 4,
+          "end_s": 10,
+          "action": "Show the full plate with ordinary cutlery nearby",
+          "camera": "stationary medium close-up",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Illustrative example; not a real restaurant review",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        }
+      ]
+    },
+    {
+      "id": "clip-b",
+      "duration_s": 10,
+      "shots": [
+        {
+          "id": "shot-3",
+          "start_s": 0,
+          "end_s": 5,
+          "action": "Show an illustrative ingredient detail of the same generic dish",
+          "camera": "fixed detail",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Illustrative example; not a real restaurant review",
+          "voice_en": "Show the full portion, one detail, and how to order.",
+          "voice_zh": "展示完整份量、一个细节和下单方法。",
+          "caption_en": "Show the full portion, one detail, and how to order.",
+          "caption_zh": "展示完整份量、一个细节和下单方法。"
+        },
+        {
+          "id": "shot-4",
+          "start_s": 5,
+          "end_s": 10,
+          "action": "Reserve a neutral space for verified order information, not invented prices",
+          "camera": "fixed overhead or medium close-up",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Illustrative example; not a real restaurant review",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "restaurant-portion",
+    "answer": "Show the complete portion, one visible preparation detail and genuine information about how to order",
+    "limits": "No genuine restaurant case or verified price, visit, sales or comparison numbers",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "completed_plays",
+      "value": null,
+      "unit": "count",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ]
+}
