@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "record_id": "replace-with-your-question",
+  "stage": "plan",
+  "problem": {
+    "audience": "Replace with intended audience",
+    "situation": "Replace with concrete situation",
+    "question": "Replace with one question",
+    "value": "Replace with repeatable useful action",
+    "limits": "Replace with what cannot be verified",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 20,
+    "max_clip_seconds": 15,
+    "limit_basis": "assumed"
+  },
+  "evidence": [
+    {
+      "id": "teaching-props",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "Synthetic fixture; no actual media or external resource",
+      "observation": "Planned generic props only, not a recorded fact",
+      "rights": "pending",
+      "rights_note": "No media created; rights must be checked before rendering"
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-advice",
+      "kind": "advice",
+      "text": "Replace with the proposed advice",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 10,
+      "shots": [
+        {
+          "id": "shot-1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "Replace with single visible action",
+          "camera": "stable detail or over-shoulder",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Replace with the actual visible disclosure",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        },
+        {
+          "id": "shot-2",
+          "start_s": 4,
+          "end_s": 10,
+          "action": "Replace with single visible action",
+          "camera": "stationary medium close-up",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Replace with the actual visible disclosure",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        }
+      ]
+    },
+    {
+      "id": "clip-b",
+      "duration_s": 10,
+      "shots": [
+        {
+          "id": "shot-3",
+          "start_s": 0,
+          "end_s": 5,
+          "action": "Replace with single visible action",
+          "camera": "fixed detail",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Replace with the actual visible disclosure",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        },
+        {
+          "id": "shot-4",
+          "start_s": 5,
+          "end_s": 10,
+          "action": "Replace with single visible action",
+          "camera": "fixed overhead or medium close-up",
+          "sound": "quiet room tone; relevant object sound; one clear speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "teaching-props"
+          ],
+          "claim_ids": [
+            "teaching-advice"
+          ],
+          "disclosure": "Replace with the actual visible disclosure",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Not reviewed; fictional planning fixture only"
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "replace-with-question-family",
+    "answer": "Replace with useful answer",
+    "limits": "Replace with actual limits",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "completed_plays",
+      "value": null,
+      "unit": "count",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ]
+}

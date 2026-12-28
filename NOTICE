@@ -1,0 +1,49 @@
+Process-first Video Director, v0.1.1 (public starter).
+
+Original explanatory text, small original offline validator and synthetic examples.
+Apache-2.0 applies to the original files. No rights in third-party media, models, likeness, voices,
+music or separately licensed material are granted.
+
+Conceptual sources reviewed (no third-party code installed, executed or included):
+- 姜胡说, 《视频是资产不是流量》, published 2026-11-19.
+  https://jingxuan.douyin.com/m/video/7709900767659078372
+  Public page description supports choosing recurring questions and archiving usable
+  answers. This is an original adaptation to evidence-based planning, not a
+  reproduction of the article, clip, voice, or the author's reported results.
+  No open license for the article/video was observed; rights remain with owners.
+- Square-Zero-Labs/video-prompting-skill (Apache-2.0; 210 stars observed).
+  https://github.com/Square-Zero-Labs/video-prompting-skill
+  https://github.com/Square-Zero-Labs/video-prompting-skill/blob/main/video-prompting/references/models/seedance2/prompting.md
+  Inspiration: character reference, visual anchor, motion prompting.
+- Hugging Face Diffusers (Apache-2.0; 35.2k stars observed).
+  https://github.com/huggingface/diffusers
+  https://github.com/huggingface/diffusers/blob/main/src/diffusers/pipelines/ltx2/utils.py
+  Reviewed LTX prompt enhancement source with Apache-2.0 header crediting
+  Lightricks and The HuggingFace Team; general action/audio/dialogue approach only.
+- Academy Software Foundation/OpenTimelineIO (Apache-2.0; 2.2k stars observed).
+  https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+  Editorial timing and separation of media references from shot ordering.
+- Breakthrough/PySceneDetect (BSD-3-Clause; 5.9k stars observed).
+  https://github.com/Breakthrough/PySceneDetect
+  Source shot boundaries can guide manual timecoded review; automated cuts cannot
+  establish what was seen, intent, sales or permissions.
+- UniqAI, video-director (MIT code/examples; CC BY 4.0 reference vocabulary,
+  separate licensing declared in its README; 13 stars observed).
+  https://github.com/uniqaiapp/video-director
+  Inspiration for a timed storyboard and model-specific prompt handoff. No
+  reference vocabulary, code, examples or media copied; source attribution:
+  UniqAI, github.com/uniqaiapp/video-director.
+- HiAPIAI, realistic-video-prompting (MIT; 0 stars observed).
+  https://github.com/HiAPIAI/realistic-video-prompting
+  Inspiration for plausible visible acquisition, continuity, environment sound
+  and distinguishing prompt-only work from execution, not a bundled executor.
+- Official ByteDance / Volcengine documentation; factual reference, not distributed:
+  https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0
+  https://docs.volcengine.com/docs/ark/seedance-2-0-prompt-guide?lang=zh
+  Model capability, clip duration and prompt organization consulted. Current
+  mobile interface availability, cost and commercial terms vary by account.
+
+Source stars and capabilities were observed during research on 2026-12-28.
+They are not rankings, endorsements or promises of continued availability.
+No external README, skill source, model weight, published clip, transcript,
+image, soundtrack, customer data or business application code is included.
