@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "record_id": "director-sourcing-demo",
+  "stage": "plan",
+  "problem": {
+    "audience": "An overseas buyer comparing a small product",
+    "situation": "A fictional product offered with an upfront listing price but unclear delivery total",
+    "question": "What is missing from the total?",
+    "value": "Ask for item, China shipping, service fee, international shipping and country-specific import charges.",
+    "limits": "No supplier, shipment, actual price, customs rate or receipt is claimed.",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 15,
+    "max_clip_seconds": 15,
+    "limit_basis": "assumed"
+  },
+  "evidence": [
+    {
+      "id": "demo-objects",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "SYNTHETIC TEACHING PLAN ONLY — no media or case exists",
+      "observation": "Invented ordinary props and scenario; not proof of any transaction, business, product or outcome",
+      "rights": "pending",
+      "rights_note": "No generation or rights review occurred; clear every actual asset before use."
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-check",
+      "kind": "advice",
+      "text": "Ask for all relevant costs and use actual verified amounts when comparing quotes.",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 15,
+      "shots": [
+        {
+          "id": "shot-1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "Place the fictional pouch on a scale; keep display unreadable because no weight is measured.",
+          "camera": "fixed countertop detail",
+          "sound": "quiet room; one spoken line",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "A listing price is not the total.",
+          "voice_zh": "商品标价不是到手总价。",
+          "caption_en": "A listing price is not the total.",
+          "caption_zh": "商品标价不是到手总价。"
+        },
+        {
+          "id": "shot-2",
+          "start_s": 4,
+          "end_s": 9,
+          "action": "Point to paper checklist blank lines representing cost categories; captions added after render.",
+          "camera": "lock camera at same angle",
+          "sound": "paper rustle; one speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "Check shipping, service fees and import charges.",
+          "voice_zh": "确认运费、服务费和进口费用。",
+          "caption_en": "Check shipping, service fees and import charges.",
+          "caption_zh": "确认运费、服务费和进口费用。"
+        },
+        {
+          "id": "shot-3",
+          "start_s": 9,
+          "end_s": 15,
+          "action": "Hold the same paper beside the pouch, leaving amounts blank.",
+          "camera": "stable medium close-up",
+          "sound": "quiet room tone",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "Ask for a complete quote before you decide.",
+          "voice_zh": "决定之前先要一份完整报价。",
+          "caption_en": "Ask for a complete quote before you decide.",
+          "caption_zh": "决定之前先要一份完整报价。"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "director-sourcing-demo",
+    "answer": "Ask for item, China shipping, service fee, international shipping and country-specific import charges.",
+    "limits": "No supplier, shipment, actual price, customs rate or receipt is claimed.",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "qualified_questions",
+      "value": null,
+      "unit": "count",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ],
+  "director": {
+    "version": 1,
+    "purpose": "trust",
+    "metric_name": "qualified_questions",
+    "story": {
+      "mode": "process",
+      "hook": {
+        "shot_id": "shot-1",
+        "kind": "question",
+        "at_s": 0.5,
+        "visible_detail": "pouch rests on scale",
+        "evidence_ids": [
+          "demo-objects"
+        ]
+      },
+      "steps": [
+        {
+          "shot_id": "shot-2",
+          "at_s": 5,
+          "friction": "listing price omits delivery costs",
+          "action": "point at the cost-category checklist",
+          "meaning": "buyer asks for all charges before comparing"
+        }
+      ],
+      "turn_shot_id": null,
+      "payoff": {
+        "shot_id": "shot-3",
+        "at_s": 12,
+        "hold_s": 3,
+        "visible_detail": "same pouch beside blank quote checklist, no invented numbers",
+        "next_action": "send product link and destination country to get a genuine quote"
+      }
+    },
+    "anchors": [
+      {
+        "id": "sample",
+        "kind": "product",
+        "fixed_traits": "Unbranded fictional compact cloth pouch, one zipper, no commercial representation."
+      },
+      {
+        "id": "scale",
+        "kind": "prop",
+        "fixed_traits": "Plain scale and paper checklist; no readable brand or numeric measurements assumed."
+      }
+    ],
+    "shot_checks": [
+      {
+        "shot_id": "shot-1",
+        "anchor_ids": [
+          "sample",
+          "scale"
+        ],
+        "verb": "place",
+        "visible_change": "pouch rests on scale",
+        "transition": "start",
+        "cut_reason": "",
+        "state_in": {
+          "sample": "pouch closed",
+          "scale": "scale empty checklist blank"
+        },
+        "state_out": {
+          "sample": "pouch on scale",
+          "scale": "scale holds pouch checklist blank"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 0.3,
+          "end_s": 3.7
+        }
+      },
+      {
+        "shot_id": "shot-2",
+        "anchor_ids": [
+          "sample",
+          "scale"
+        ],
+        "verb": "point",
+        "visible_change": "cost categories indicated, no numbers invented",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "sample": "pouch on scale",
+          "scale": "scale holds pouch checklist blank"
+        },
+        "state_out": {
+          "sample": "pouch on scale",
+          "scale": "scale holds pouch checklist categories indicated"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 4.3,
+          "end_s": 8.7
+        }
+      },
+      {
+        "shot_id": "shot-3",
+        "anchor_ids": [
+          "sample",
+          "scale"
+        ],
+        "verb": "hold",
+        "visible_change": "unfilled quotation checklist and pouch",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "sample": "pouch on scale",
+          "scale": "scale holds pouch checklist categories indicated"
+        },
+        "state_out": {
+          "sample": "pouch on scale",
+          "scale": "checklist held beside pouch; unknown amounts blank"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 9.3,
+          "end_s": 14.7
+        }
+      }
+    ],
+    "mobile": {
+      "app": "Unverified free mobile video generator; actual account limits unknown",
+      "observed_at": null,
+      "ui_ref": null,
+      "free_attempts": null
+    },
+    "audio": {
+      "music": "none",
+      "music_evidence_ids": []
+    },
+    "media_review": null,
+    "feedback": {
+      "mode": "hypothesis",
+      "changed_variable": "hook",
+      "baseline": {
+        "value": null,
+        "observed": false,
+        "source": "",
+        "window": "",
+        "denominator": ""
+      }
+    }
+  }
+}

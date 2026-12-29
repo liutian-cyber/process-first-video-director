@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.2 — director preflight, 2026-12-29
+
+- Added an independent optional director extension and validator without changing the original schema-1 validator.
+- Independent discussion emphasized checked evidence, useful standalone answers, ordinary visual actions, continuity, spoken windows, relevant metrics and single-variable review; no mandatory dramatic twist or reach promise.
+- Added three original synthetic mobile plans and 30 behavior tests; no media or real commercial outcome is claimed.
+
 ## v0.1.1 — public starter candidate, 2026-12-28
 
 - Added a concrete free-tier lesson from two actual supplied AI demonstration clips: 15-second 720p portrait format and the difference between process contrast and a stalled food close-up. No media, personal data or analytics included.

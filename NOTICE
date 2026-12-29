@@ -1,4 +1,4 @@
-Process-first Video Director, v0.1.1 (public starter).
+Process-first Video Director, v0.1.2 (public starter).
 
 Original explanatory text, small original offline validator and synthetic examples.
 Apache-2.0 applies to the original files. No rights in third-party media, models, likeness, voices,
@@ -47,3 +47,10 @@ Source stars and capabilities were observed during research on 2026-12-28.
 They are not rankings, endorsements or promises of continued availability.
 No external README, skill source, model weight, published clip, transcript,
 image, soundtrack, customer data or business application code is included.
+
+Additional conceptual sources checked 2026-12-29 (general methods only):
+- 姜胡说, “先给改变再讲痛点”, public author page https://jingxuan.douyin.com/m/video/7717684398656976787
+- 姜胡说, “先做一版，再补知识”, public author page https://jingxuan.douyin.com/m/video/7710605300000825471
+- 姜胡说, audience retention and useful work, public author page https://jingxuan.douyin.com/m/video/7721768481598868751
+- Author video pages https://www.douyin.com/video/7561825588315442468 and https://www.douyin.com/video/7569977115399998766 — a reviewer sampled visible frames at multiple moments with playback muted, not full audiovisual analysis. General stable-framing and visible demonstration principles only. No footage or transcript was extracted, copied, redistributed, or used as a dataset.
+- Independent model-assisted review evaluated abstract methods, not copied creator wording; the new examples, schema and tests are original teaching fixtures and code. No endorsement, traffic, rights clearance or real production claimed.

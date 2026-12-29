@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "record_id": "director-restaurant-demo",
+  "stage": "plan",
+  "problem": {
+    "audience": "An independent café owner",
+    "situation": "An illustrative café food-video plan where the viewer cannot identify the portion",
+    "question": "Can a first-time viewer understand this plate?",
+    "value": "Show portion, fillings and one clear order cue before uploading.",
+    "limits": "Synthetic training only, no real restaurant footage, menu, performance or sales claims.",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 15,
+    "max_clip_seconds": 15,
+    "limit_basis": "assumed"
+  },
+  "evidence": [
+    {
+      "id": "demo-objects",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "SYNTHETIC TEACHING PLAN ONLY — no media or case exists",
+      "observation": "Invented ordinary props and scenario; not proof of any transaction, business, product or outcome",
+      "rights": "pending",
+      "rights_note": "No generation or rights review occurred; clear every actual asset before use."
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-check",
+      "kind": "advice",
+      "text": "Use a complete serving, visible filling and a verified ordering cue for a first-time viewer.",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 15,
+      "shots": [
+        {
+          "id": "shot-1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "A pair of hands slides the single plate into view, then holds it still.",
+          "camera": "stable close medium from above",
+          "sound": "quiet room tone; soft plate sound",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "What does one order look like?",
+          "voice_zh": "点一份是什么样子？",
+          "caption_en": "What does one order look like?",
+          "caption_zh": "点一份是什么样子？"
+        },
+        {
+          "id": "shot-2",
+          "start_s": 4,
+          "end_s": 9,
+          "action": "Same hands gently split the sandwich on the same plate.",
+          "camera": "stationary closer view, same screen direction",
+          "sound": "soft food handling, one speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "Show the filling, not just the steam.",
+          "voice_zh": "别只拍热气，把夹馅拍清楚。",
+          "caption_en": "Show the filling, not just the steam.",
+          "caption_zh": "别只拍热气，把夹馅拍清楚。"
+        },
+        {
+          "id": "shot-3",
+          "start_s": 9,
+          "end_s": 15,
+          "action": "Camera returns to full plate, two halves in view; no fictional menu text.",
+          "camera": "stable medium close, no push-in",
+          "sound": "quiet room tone; one speaker",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "Now show the portion and how to order.",
+          "voice_zh": "最后让人看到分量，并说明如何点单。",
+          "caption_en": "Now show the portion and how to order.",
+          "caption_zh": "最后让人看到分量，并说明如何点单。"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "director-restaurant-demo",
+    "answer": "Show portion, fillings and one clear order cue before uploading.",
+    "limits": "Synthetic training only, no real restaurant footage, menu, performance or sales claims.",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "completion_rate",
+      "value": null,
+      "unit": "rate",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ],
+  "director": {
+    "version": 1,
+    "purpose": "validation",
+    "metric_name": "completion_rate",
+    "story": {
+      "mode": "diagnosis",
+      "hook": {
+        "shot_id": "shot-1",
+        "kind": "question",
+        "at_s": 0.5,
+        "visible_detail": "plate and full portion enter frame",
+        "evidence_ids": [
+          "demo-objects"
+        ]
+      },
+      "steps": [
+        {
+          "shot_id": "shot-2",
+          "at_s": 5,
+          "friction": "food close-up hides filling",
+          "action": "split the same sandwich",
+          "meaning": "viewer can see what one serving contains"
+        }
+      ],
+      "turn_shot_id": null,
+      "payoff": {
+        "shot_id": "shot-3",
+        "at_s": 12,
+        "hold_s": 3,
+        "visible_detail": "both halves on the same plate, with separate factual order instruction to be added only when verified",
+        "next_action": "record a 3-shot portion/filling/order cue test; do not invent ordering details"
+      }
+    },
+    "anchors": [
+      {
+        "id": "plate",
+        "kind": "prop",
+        "fixed_traits": "One unbranded ceramic white plate with fictional simple sandwich, no real restaurant representation."
+      }
+    ],
+    "shot_checks": [
+      {
+        "shot_id": "shot-1",
+        "anchor_ids": [
+          "plate"
+        ],
+        "verb": "slide",
+        "visible_change": "plate and full portion enter frame",
+        "transition": "start",
+        "cut_reason": "",
+        "state_in": {
+          "plate": "whole sandwich uncut"
+        },
+        "state_out": {
+          "plate": "whole sandwich shown from side"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 0.3,
+          "end_s": 3.7
+        }
+      },
+      {
+        "shot_id": "shot-2",
+        "anchor_ids": [
+          "plate"
+        ],
+        "verb": "split",
+        "visible_change": "cross section becomes visible",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "plate": "whole sandwich shown from side"
+        },
+        "state_out": {
+          "plate": "sandwich split to show filling"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 4.3,
+          "end_s": 8.7
+        }
+      },
+      {
+        "shot_id": "shot-3",
+        "anchor_ids": [
+          "plate"
+        ],
+        "verb": "show",
+        "visible_change": "both halves and original plate are visible",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "plate": "sandwich split to show filling"
+        },
+        "state_out": {
+          "plate": "both halves visible on the same plate"
+        },
+        "speech": {
+          "lang": "en",
+          "start_s": 9.3,
+          "end_s": 14.7
+        }
+      }
+    ],
+    "mobile": {
+      "app": "Unverified free mobile video generator; actual account limits unknown",
+      "observed_at": null,
+      "ui_ref": null,
+      "free_attempts": null
+    },
+    "audio": {
+      "music": "none",
+      "music_evidence_ids": []
+    },
+    "media_review": null,
+    "feedback": {
+      "mode": "hypothesis",
+      "changed_variable": "hook",
+      "baseline": {
+        "value": null,
+        "observed": false,
+        "source": "",
+        "window": "",
+        "denominator": ""
+      }
+    }
+  }
+}

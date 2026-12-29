@@ -21,6 +21,8 @@ If the user wants a real case and footage cannot be accessed, don't substitute a
 
 ## 2. Turn the process into a visual narrative
 
+For evidence-first mobile shorts, consult [story and director preflight](references/evidence-first-story.md). Choose one audience decision and one measurement purpose; a standalone answer is more important than a fixed plot or high cut count. A checked real result may be the opening visual, otherwise open with a specific question or openly labeled illustration. Use a dramatic turn only when it clarifies the decision.
+
 Start with a concrete problem or an action that makes the problem apparent. Show progressively useful steps; when there is a result, show what can actually be observed. End with one actionable takeaway or honest next step.
 
 Use each shot for one main visible action, one camera behavior, and one clear purpose. Settle identity, scene and prop references before video; keep clothing, lighting, relative size, screen direction and object continuity across clips. Avoid extra performers, busy pans, complicated handoffs, fictional receipts, unreadable precision text and decorative action that misleads.
@@ -29,7 +31,7 @@ For each shot plan: clip/shot ID, approximate time budget, action, framing and c
 
 ## 3. Render only within actual capability
 
-If asked for prompts, deliver prompts, not claimed video output. Put duration, orientation, resolution and other UI controls on a separate settings line. Verify currently available tool settings first. For Doubao/Seedance 2.0, published documentation describes up to 15 seconds per audiovisual output; the mobile UI may offer less. For free-tier generation, verify the actual account UI. Design one short problem–action–answer clip per generation, with a clear opening by 3 seconds and a final 2-second reveal. Do not spend credits testing unavailable settings. In one manually generated free-account test, two 15.07-second 720×1280 clips with AAC audio were supplied for review; that is evidence for this account/test only, not a general quota or resolution guarantee. For longer videos use two compatible clips only if both can be generated without extra cost. A useful default is 9:16, 720p when adequate, natural sound, restrained motion, English speech for English-speaking viewers, accurately translated Chinese script.
+If asked for prompts, deliver prompts, not claimed video output. Respect the user’s chosen renderer; do not substitute one merely because it is available. Put duration, orientation, resolution and other UI controls on a separate settings line. Verify currently available tool settings first. For Doubao/Seedance 2.0, published documentation describes up to 15 seconds per audiovisual output; the mobile UI may offer less. For free-tier generation, verify the actual account UI. Design one short problem–action–answer clip per generation, with a clear opening by 3 seconds and a final 2-second reveal. Do not spend credits testing unavailable settings. In one manually generated free-account test, two 15.07-second 720×1280 clips with AAC audio were supplied for review; that is evidence for this account/test only, not a general quota or resolution guarantee. For longer videos use two compatible clips only if both can be generated without extra cost. A useful default is 9:16, 720p when adequate, natural sound, restrained motion, English speech for English-speaking viewers, accurately translated Chinese script.
 
 If a clip is rejected, assess the tool's explanation, rights and input safety. Simplify legitimately; do not bypass restrictions or repeatedly submit the same failed prompt. Keep actual evidence footage unchanged. Prompting or a structural test does not establish good lip sync, clear hands, or factual accuracy.
 
@@ -53,3 +55,7 @@ python3 scripts/validate_record.py plan.json --release-check
 ~~~
 
 The first catches malformed records and common evidence/timing mistakes; declaring a record published automatically triggers the same stricter checks as the second, which requires reported review states and cleared referenced rights. Neither plays media, verifies URLs, validates ownership, guarantees quality, nor authorizes publication. Keep private source data outside this distributable skill.
+
+## Additional director preflight (v0.1.2)
+
+For new mobile stories, inspect the three fictional director examples in examples/, add the director extension and run python3 scripts/validate_director.py plan.json. The optional checker verifies chronological story points, proof-led openings, purpose/metric match, stable object states, generation-only free attempt budget, individual spoken windows, and review declarations. Original schema 1 remains unchanged. Use --release-check only with actual fully reviewed media. Both tools check structured declarations, not media, rights or publishing. See [the director reference](references/evidence-first-story.md).
