@@ -1,6 +1,6 @@
 # Process-first Video Director
 
-**Public starter v0.1.1 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
+**Public starter v0.1.2 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
 
 A compact, industry-neutral workflow for planning short videos as reusable answers to audience questions. Start with a real problem, show the process that answers it, check every claim and its right to be shown, and keep the transcript/evidence so the next answer builds on the last.
 
@@ -26,4 +26,8 @@ Examples are fictional teaching plans, not customer orders or actual restaurant 
 
 Run tests: python3 -m unittest discover -s tests -v.
 
-The original text and validator are released under Apache-2.0; see LICENSE and NOTICE. No third-party scripts, videos, model weights, media or business source code are included. The first public edition is distributed in a dedicated branch, separately from the game-release skill. The 21 synthetic tests cover record structure, not actual video or platform verification.
+The original text and validator are released under Apache-2.0; see LICENSE and NOTICE. No third-party scripts, videos, model weights, media or business source code are included. The first public edition is distributed in a dedicated branch, separately from the game-release skill. The original 21 schema tests and 30 added director-behavior tests cover record structure and declarations, not actual video or platform verification.
+
+## New in v0.1.2
+
+Past drafts exposed vague actions, portrait-format drift, lines too long for their shots and declarations mistaken for evidence. Independent research and discussion led to a proof-led or question-led opening, a useful standalone answer, a visible close, continuity checks and one measurable iteration. The optional director checker preserves the original schema-1 workflow. Three synthetic plans cover restaurant coaching, transparent sourcing and a fictional stay-decision vignette. Run python3 scripts/validate_director.py examples/director-restaurant-demo.json; use --release-check plus actual independent viewing before release. No claim of video production quality, views, commercial success or rendering in this release.
