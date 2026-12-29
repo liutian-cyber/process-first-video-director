@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "record_id": "director-stay-drama-demo",
+  "stage": "plan",
+  "problem": {
+    "audience": "A couple considering a lodging package",
+    "situation": "An original fictional conversation about an ambiguous lodging offer",
+    "question": "Should they book based on price alone?",
+    "value": "Check eligible dates, included services and cancellation terms before buying.",
+    "limits": "Fictional teaching vignette; no actual lodging product, discount, facilities, availability or sale.",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 15,
+    "max_clip_seconds": 15,
+    "limit_basis": "assumed"
+  },
+  "evidence": [
+    {
+      "id": "demo-objects",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "SYNTHETIC TEACHING PLAN ONLY — no media or case exists",
+      "observation": "Invented ordinary props and scenario; not proof of any transaction, business, product or outcome",
+      "rights": "pending",
+      "rights_note": "No generation or rights review occurred; clear every actual asset before use."
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-check",
+      "kind": "advice",
+      "text": "Before booking a lodging offer, verify eligibility dates, included services and refund/cancellation conditions.",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 15,
+      "shots": [
+        {
+          "id": "shot-1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "Guest lifts phone at the table and asks; partner listens.",
+          "camera": "steady medium two-shot",
+          "sound": "natural indoor tone; guest only",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "",
+          "voice_zh": "这个价格，周末也能用吗？",
+          "caption_en": "",
+          "caption_zh": "这个价格，周末也能用吗？"
+        },
+        {
+          "id": "shot-2",
+          "start_s": 4,
+          "end_s": 9,
+          "action": "Partner points at the same phone without showing fictional offer details.",
+          "camera": "same medium two-shot, preserve position",
+          "sound": "partner only; gentle room tone",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "",
+          "voice_zh": "先看适用日期、包含项目。",
+          "caption_en": "",
+          "caption_zh": "先看适用日期、包含项目。"
+        },
+        {
+          "id": "shot-3",
+          "start_s": 9,
+          "end_s": 15,
+          "action": "Guest puts phone down and nods rather than pretending to buy.",
+          "camera": "same framing; hold 3s",
+          "sound": "guest speaks; room tone",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI DEMONSTRATION — illustrative only / AI示范，非真实案例",
+          "voice_en": "",
+          "voice_zh": "再看退改规则，合适了再订。",
+          "caption_en": "",
+          "caption_zh": "再看退改规则，合适了再订。"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "director-stay-drama-demo",
+    "answer": "Check eligible dates, included services and cancellation terms before buying.",
+    "limits": "Fictional teaching vignette; no actual lodging product, discount, facilities, availability or sale.",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "correct_answer_rate",
+      "value": null,
+      "unit": "rate",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ],
+  "director": {
+    "version": 1,
+    "purpose": "validation",
+    "metric_name": "correct_answer_rate",
+    "story": {
+      "mode": "drama",
+      "hook": {
+        "shot_id": "shot-1",
+        "kind": "question",
+        "at_s": 0.5,
+        "visible_detail": "guest shows uncertainty with phone",
+        "evidence_ids": [
+          "demo-objects"
+        ]
+      },
+      "steps": [
+        {
+          "shot_id": "shot-2",
+          "at_s": 5,
+          "friction": "price alone does not reveal dates or inclusions",
+          "action": "partner checks conditions before paying",
+          "meaning": "avoid premature booking decisions"
+        }
+      ],
+      "turn_shot_id": "shot-2",
+      "payoff": {
+        "shot_id": "shot-3",
+        "at_s": 12,
+        "hold_s": 3,
+        "visible_detail": "both fictional characters decide to verify conditions before buying",
+        "next_action": "check dates, included items and cancellation terms on the real offer"
+      }
+    },
+    "anchors": [
+      {
+        "id": "guest",
+        "kind": "person",
+        "fixed_traits": "Fictional adult guest in plain navy sweater, same person and clothing."
+      },
+      {
+        "id": "partner",
+        "kind": "person",
+        "fixed_traits": "Fictional adult companion in plain beige sweater, same person and clothing."
+      },
+      {
+        "id": "phone",
+        "kind": "prop",
+        "fixed_traits": "Unbranded phone with screen turned away; no real offer or facility claims."
+      }
+    ],
+    "shot_checks": [
+      {
+        "shot_id": "shot-1",
+        "anchor_ids": [
+          "guest",
+          "partner",
+          "phone"
+        ],
+        "verb": "lift",
+        "visible_change": "guest shows uncertainty with phone",
+        "transition": "start",
+        "cut_reason": "",
+        "state_in": {
+          "guest": "guest seated with phone face down",
+          "partner": "partner seated listening",
+          "phone": "phone face down"
+        },
+        "state_out": {
+          "guest": "guest holds phone toward self",
+          "partner": "partner listening",
+          "phone": "phone held screen away"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 0.3,
+          "end_s": 3.7
+        }
+      },
+      {
+        "shot_id": "shot-2",
+        "anchor_ids": [
+          "guest",
+          "partner",
+          "phone"
+        ],
+        "verb": "point",
+        "visible_change": "partner redirects attention to terms",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "guest": "guest holds phone toward self",
+          "partner": "partner listening",
+          "phone": "phone held screen away"
+        },
+        "state_out": {
+          "guest": "guest listens while holding phone",
+          "partner": "partner points toward phone",
+          "phone": "phone held screen away"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 4.3,
+          "end_s": 8.7
+        }
+      },
+      {
+        "shot_id": "shot-3",
+        "anchor_ids": [
+          "guest",
+          "partner",
+          "phone"
+        ],
+        "verb": "set down",
+        "visible_change": "decision deferred pending verified conditions",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "guest": "guest listens while holding phone",
+          "partner": "partner points toward phone",
+          "phone": "phone held screen away"
+        },
+        "state_out": {
+          "guest": "guest sets phone on table",
+          "partner": "partner nods",
+          "phone": "phone face up angled away"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 9.3,
+          "end_s": 14.7
+        }
+      }
+    ],
+    "mobile": {
+      "app": "Unverified free mobile video generator; actual account limits unknown",
+      "observed_at": null,
+      "ui_ref": null,
+      "free_attempts": null
+    },
+    "audio": {
+      "music": "none",
+      "music_evidence_ids": []
+    },
+    "media_review": null,
+    "feedback": {
+      "mode": "hypothesis",
+      "changed_variable": "hook",
+      "baseline": {
+        "value": null,
+        "observed": false,
+        "source": "",
+        "window": "",
+        "denominator": ""
+      }
+    }
+  }
+}
