@@ -37,7 +37,7 @@ If a clip is rejected, assess the tool's explanation, rights and input safety. S
 
 ## 4. Review and publish only after evidence is ready
 
-Read [review and reuse](references/review-and-reuse.md). Watch the rendered clip, check each claimed fact against its source, inspect hand/object integrity, voice, subtitle meaning/timing and crop, and confirm identity/continuity and applicable rights. Synthetic or staged scenes that could be mistaken for documentary proof need visible, understandable disclosure. Fix discrepancies or remove affected assertions; a good-looking false detail is unacceptable.
+First distinguish a sender claim from the actual artifact. Recover the existing original, verify its exact bytes and independently decode it using [artifact handoff](references/artifact-handoff.md) before content review. Do not regenerate solely because a transfer failed. Read [review and reuse](references/review-and-reuse.md). Watch the rendered clip, check each claimed fact against its source, inspect hand/object integrity, voice, subtitle meaning/timing and crop, and confirm identity/continuity and applicable rights. Synthetic or staged scenes that could be mistaken for documentary proof need visible, understandable disclosure. Fix discrepancies or remove affected assertions; a good-looking false detail is unacceptable.
 
 Never claim a video, publication, sale, shipping event, tested conversion improvement or audience metric unless separately verified. Only publish with user authorization and explicit destination. If upload status is unknown, read it back before retrying.
 
