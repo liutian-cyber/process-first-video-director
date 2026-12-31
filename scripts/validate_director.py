@@ -383,6 +383,10 @@ def main():
         record = json.loads(args.record.read_text(encoding="utf-8"))
         release = base.release_required(record, release)
         errors, warnings = validate(record, release)
+        if isinstance(record,dict) and ('storyboard' in record or release or record.get('stage')=='reviewed'):
+            import story_gate
+            errors=story_gate.check(record,'review' if release else 'plan',check_file=True)
+            warnings.append("Draft validation alone does not permit rendering. For render or media checks use story_gate.py.")
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, OverflowError) as exc:
         errors, warnings = [f"invalid input: {exc}"], []
     print(json.dumps({
