@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "record_id": "story-dumplings",
+  "stage": "plan",
+  "problem": {
+    "audience": "想把菜拍明白的独立餐馆经营者",
+    "situation": "外带餐的小视频只有食物特写",
+    "question": "观众看完能说出一份有多少吗？",
+    "value": "拍完细节，保留一个完整标准份的镜头。",
+    "limits": "虚构教学情景，不指向任何店，不保证订单或效果。",
+    "demand": "hypothesis",
+    "demand_evidence_ids": []
+  },
+  "format": {
+    "aspect": "9:16",
+    "resolution": "720x1280",
+    "target_seconds": 22,
+    "max_clip_seconds": 22,
+    "limit_basis": "assumed"
+  },
+  "evidence": [
+    {
+      "id": "demo-objects",
+      "kind": "illustration",
+      "checked": false,
+      "source_ref": "原创虚构分镜示范，无实拍文件",
+      "observation": "八只锅贴仅是故事道具；不得用于证明某家店一份有八只。",
+      "rights": "pending",
+      "rights_note": "本例未拍摄，正式制作前须核实道具素材与演员授权。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "teaching-check",
+      "kind": "advice",
+      "text": "拍菜别只拍特写，留一个完整镜头，让人看清一份到底有多少。",
+      "evidence_ids": []
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-a",
+      "duration_s": 22,
+      "shots": [
+        {
+          "id": "s1",
+          "start_s": 0,
+          "end_s": 4,
+          "action": "姐姐左手拿着手机，右手停在半开的盒盖上。",
+          "camera": "中近景，手机在画左，盒盖在下，嘴不遮挡。",
+          "sound": "冰柜低鸣，纸盖轻响。",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [],
+          "disclosure": "AI 情景演示，非真实店铺或顾客记录",
+          "voice_en": "",
+          "voice_zh": "爸又问，一盒几个？",
+          "caption_en": "",
+          "caption_zh": "爸又问，一盒几个？"
+        },
+        {
+          "id": "s2",
+          "start_s": 4,
+          "end_s": 8,
+          "action": "弟弟抬起一根手指，停在胸前；姐姐从手机上抬眼。",
+          "camera": "平视近景，焦点落在弟弟的脸，姐姐在左边缘。",
+          "sound": "冰柜声连续，木筷碰桌一声。",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [],
+          "disclosure": "AI 情景演示，非真实店铺或顾客记录",
+          "voice_en": "",
+          "voice_zh": "你那条，我就看见一个。",
+          "caption_en": "",
+          "caption_zh": "你那条，我就看见一个。"
+        },
+        {
+          "id": "s3",
+          "start_s": 8,
+          "end_s": 12,
+          "action": "姐姐把盒盖翻平，举起手机重新取景。",
+          "camera": "侧前中景，保留姐姐的嘴和手机高度。",
+          "sound": "纸盖擦过红布，衣袖轻响。",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [],
+          "disclosure": "AI 情景演示，非真实店铺或顾客记录",
+          "voice_en": "",
+          "voice_zh": "行，你再看一遍。",
+          "caption_en": "",
+          "caption_zh": "行，你再看一遍。"
+        },
+        {
+          "id": "s4",
+          "start_s": 12,
+          "end_s": 16,
+          "action": "姐姐举高手机，露出盒沿、两排各四只和旁边的一双筷子，随后轻点发送。",
+          "camera": "俯拍，从脆边平稳拉到全盒，最后两秒稳住。",
+          "sound": "仅冰柜低鸣和远处收凳声，无人声。",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [
+            "teaching-check"
+          ],
+          "disclosure": "AI 情景演示，非真实店铺或顾客记录",
+          "voice_en": "",
+          "voice_zh": "",
+          "caption_en": "",
+          "caption_zh": ""
+        },
+        {
+          "id": "s5",
+          "start_s": 16,
+          "end_s": 22,
+          "action": "姐姐低头看手机，读出回复；弟弟在另一排边补一双筷子。",
+          "camera": "中近景含姐姐面部和全盒，收尾留两秒半。",
+          "sound": "轻微提示音；两双筷子落桌，留室内底噪。",
+          "mode": "generated",
+          "evidence_ids": [
+            "demo-objects"
+          ],
+          "claim_ids": [],
+          "disclosure": "AI 情景演示，非真实店铺或顾客记录",
+          "voice_en": "",
+          "voice_zh": "爸说，给我留四个。",
+          "caption_en": "",
+          "caption_zh": "爸说，给我留四个。"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "evidence": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "rights_privacy": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "disclosure": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "visual": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "audio_captions": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "outcome": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    },
+    "platform": {
+      "status": "pending",
+      "note": "Planning fixture only; not reviewed or rendered."
+    }
+  },
+  "publication": {
+    "status": "draft",
+    "verified": false,
+    "public_url": "",
+    "authorized_destination": ""
+  },
+  "asset": {
+    "question_family": "portion-visibility",
+    "answer": "拍菜别只拍特写，留一个完整镜头，让人看清一份到底有多少。",
+    "limits": "虚构教学情景，不指向任何店，不保证订单或效果。",
+    "actual_transcript": "",
+    "reuse_events": []
+  },
+  "metrics": [
+    {
+      "name": "correct_answer_rate",
+      "value": null,
+      "unit": "rate",
+      "window": "",
+      "source": "",
+      "denominator": "",
+      "observed": false
+    }
+  ],
+  "director": {
+    "version": 1,
+    "purpose": "validation",
+    "metric_name": "correct_answer_rate",
+    "story": {
+      "mode": "drama",
+      "hook": {
+        "shot_id": "s1",
+        "kind": "question",
+        "at_s": 0.5,
+        "visible_detail": "姐姐举起手机，左手悬在将要合上的盒盖上。",
+        "evidence_ids": [
+          "demo-objects"
+        ]
+      },
+      "steps": [
+        {
+          "shot_id": "s2",
+          "at_s": 5,
+          "friction": "姐姐确信自己拍了整盒，回放里却反复只看见一只。",
+          "action": "弟弟比出一根手指，姐姐停止合盖。",
+          "meaning": "特写好看，不等于说清分量。"
+        },
+        {
+          "shot_id": "s4",
+          "at_s": 13,
+          "friction": "只见局部，无法决定怎么分。",
+          "action": "抬高手机，把盒子四边和两排锅贴都拍进去。",
+          "meaning": "不靠解说也能数清。"
+        }
+      ],
+      "turn_shot_id": "s2",
+      "payoff": {
+        "shot_id": "s5",
+        "at_s": 19.5,
+        "hold_s": 2.5,
+        "visible_detail": "全盒仍在画面下方，两双筷子分别搁在两排旁边。",
+        "next_action": "下一条菜品视频拍完特写后，退一步留下完整标准份，再静音看一次能否数清。"
+      }
+    },
+    "anchors": [
+      {
+        "id": "jie",
+        "kind": "person",
+        "fixed_traits": "姐姐，成年，短发，靛蓝围裙，习惯把食物拍得很近，站画左。"
+      },
+      {
+        "id": "di",
+        "kind": "person",
+        "fixed_traits": "弟弟，成年，灰卫衣挽右袖，负责收摊，站画右。"
+      },
+      {
+        "id": "box",
+        "kind": "prop",
+        "fixed_traits": "牛皮纸方盒不移动，八只锅贴分两排各四，红格布压在左下角。"
+      },
+      {
+        "id": "phone",
+        "kind": "prop",
+        "fixed_traits": "黑色手机，青色绳结；屏幕避开镜头，不伪造聊天记录。"
+      }
+    ],
+    "shot_checks": [
+      {
+        "shot_id": "s1",
+        "anchor_ids": [
+          "jie",
+          "di",
+          "phone",
+          "box"
+        ],
+        "verb": "举手机",
+        "visible_change": "半开的盒盖，姐看手机",
+        "transition": "start",
+        "cut_reason": "",
+        "state_in": {
+          "jie": "姐姐在左，手扶盒盖",
+          "di": "弟弟在右收台",
+          "phone": "黑手机在左手边",
+          "box": "两排各四只，盒盖半开"
+        },
+        "state_out": {
+          "jie": "姐姐在左，半开的盒盖，姐看手机",
+          "di": "弟弟在右，半开的盒盖，姐看手机",
+          "phone": "黑手机，半开的盒盖，姐看手机",
+          "box": "两排各四只，半开的盒盖，姐看手机"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 0.4,
+          "end_s": 3.35
+        }
+      },
+      {
+        "shot_id": "s2",
+        "anchor_ids": [
+          "jie",
+          "di",
+          "phone",
+          "box"
+        ],
+        "verb": "伸一指",
+        "visible_change": "一指停在胸前，盒盖松开",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "jie": "姐姐在左，半开的盒盖，姐看手机",
+          "di": "弟弟在右，半开的盒盖，姐看手机",
+          "phone": "黑手机，半开的盒盖，姐看手机",
+          "box": "两排各四只，半开的盒盖，姐看手机"
+        },
+        "state_out": {
+          "jie": "姐姐在左，一指停在胸前，盒盖松开",
+          "di": "弟弟在右，一指停在胸前，盒盖松开",
+          "phone": "黑手机，一指停在胸前，盒盖松开",
+          "box": "两排各四只，一指停在胸前，盒盖松开"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 4.4,
+          "end_s": 7.35
+        }
+      },
+      {
+        "shot_id": "s3",
+        "anchor_ids": [
+          "jie",
+          "di",
+          "phone",
+          "box"
+        ],
+        "verb": "举高取景",
+        "visible_change": "盒盖翻平，手机已举高",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "jie": "姐姐在左，一指停在胸前，盒盖松开",
+          "di": "弟弟在右，一指停在胸前，盒盖松开",
+          "phone": "黑手机，一指停在胸前，盒盖松开",
+          "box": "两排各四只，一指停在胸前，盒盖松开"
+        },
+        "state_out": {
+          "jie": "姐姐在左，盒盖翻平，手机已举高",
+          "di": "弟弟在右，盒盖翻平，手机已举高",
+          "phone": "黑手机，盒盖翻平，手机已举高",
+          "box": "两排各四只，盒盖翻平，手机已举高"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 8.4,
+          "end_s": 11.35
+        }
+      },
+      {
+        "shot_id": "s4",
+        "anchor_ids": [
+          "box"
+        ],
+        "verb": "拉开露出整盒",
+        "visible_change": "全盒入镜，红布仍压左下角",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "box": "两排各四只，盒盖翻平，手机已举高"
+        },
+        "state_out": {
+          "box": "两排各四只，全盒入镜，红布仍压左下角"
+        },
+        "speech": null
+      },
+      {
+        "shot_id": "s5",
+        "anchor_ids": [
+          "jie",
+          "di",
+          "phone",
+          "box"
+        ],
+        "verb": "放筷子",
+        "visible_change": "两双筷子并排，盒子仍在原位",
+        "transition": "match",
+        "cut_reason": "",
+        "state_in": {
+          "jie": "姐姐在左，盒盖翻平，手机已举高",
+          "di": "弟弟在右，盒盖翻平，手机已举高",
+          "phone": "黑手机，盒盖翻平，手机已举高",
+          "box": "两排各四只，全盒入镜，红布仍压左下角"
+        },
+        "state_out": {
+          "jie": "姐姐在左，两双筷子并排，盒子仍在原位",
+          "di": "弟弟在右，两双筷子并排，盒子仍在原位",
+          "phone": "黑手机，两双筷子并排，盒子仍在原位",
+          "box": "两排各四只，两双筷子并排，盒子仍在原位"
+        },
+        "speech": {
+          "lang": "zh",
+          "start_s": 16.65,
+          "end_s": 19.4
+        }
+      }
+    ],
+    "mobile": {
+      "app": "教学假设，不代表任何账户已确认额度",
+      "observed_at": null,
+      "ui_ref": null,
+      "free_attempts": null
+    },
+    "audio": {
+      "music": "none",
+      "music_evidence_ids": []
+    },
+    "media_review": null,
+    "feedback": {
+      "mode": "hypothesis",
+      "changed_variable": "payoff",
+      "baseline": {
+        "value": null,
+        "observed": false,
+        "source": "",
+        "window": "",
+        "denominator": ""
+      }
+    }
+  },
+  "storyboard": {
+    "title": "给你留四个",
+    "message": "拍菜别只拍特写，留一个完整镜头，让人看清一份到底有多少。",
+    "goal": "姐弟收摊，想把最后一盒锅贴带给爸爸。",
+    "obstacle": "爸爸看过视频还问一盒几个。",
+    "decision": "姐姐不再解释，重新举高手机把整盒拍进去。",
+    "reveal": "s4",
+    "payoff": "爸爸能分出一半给女儿，弟弟顺手添了第二双筷子。",
+    "if_removed": "拿掉拍全盒这一镜，爸爸从猜数量到准确留一半的转变就失去了依据。",
+    "narrative": "收摊前，姐姐刚要扣上饭盒，爸爸又问一盒几个。她有点不服气，明明刚发了视频。弟弟伸出一根手指，指出她只顾拍脆边。姐姐把手机举高重拍。这一次，爸爸没有再问分量，只回了句给她留四个。弟弟把刚收回的第二双筷子又摆了出来。",
+    "mode": "dialogue",
+    "method": "虚构情景演示；每句由镜头内的人自然说出，物品特写仅留环境声，字幕按实录后制。无配乐。",
+    "scenes": {
+      "counter": {
+        "place": "打烊前的家常小店出餐台",
+        "time": "冬夜九点，连续几分钟",
+        "light": "左侧暖灯照亮锅贴，街边蓝光勾人物轮廓",
+        "props": "牛皮纸盒、红格布、黑手机、两双木筷",
+        "continuity": "盒子长边平行桌沿，八只锅贴自始至终不动。左姐右弟，视线不过轴。"
+      }
+    },
+    "shots": [
+      {
+        "shot_id": "s1",
+        "role": "疑问",
+        "scene": "counter",
+        "cast": [
+          "jie",
+          "di"
+        ],
+        "expression": "眉梢抬起，嘴角有一点不服气；弟弟低头收筷子。",
+        "delivery": "轻声困惑，“又”字稍重，末尾上扬。",
+        "transition": "顺姐姐的视线切弟弟。",
+        "speaker": "jie",
+        "mode": "dialogue",
+        "mouth_visible": true,
+        "others_quiet": true,
+        "framing": "face"
+      },
+      {
+        "shot_id": "s2",
+        "role": "阻力",
+        "scene": "counter",
+        "cast": [
+          "jie",
+          "di"
+        ],
+        "expression": "忍笑，挑眉看姐姐；姐姐收住笑，不出声。",
+        "delivery": "“你那条”后停半拍，轻轻逗她。",
+        "transition": "手指落下，接手机往上抬。",
+        "speaker": "di",
+        "mode": "dialogue",
+        "mouth_visible": true,
+        "others_quiet": true,
+        "framing": "face"
+      },
+      {
+        "shot_id": "s3",
+        "role": "选择",
+        "scene": "counter",
+        "cast": [
+          "jie",
+          "di"
+        ],
+        "expression": "姐姐恍然，抿嘴笑后开口；弟弟侧身让开。",
+        "delivery": "先吸气，轻快，带一点自我调侃。",
+        "transition": "按手机朝向切俯拍。",
+        "speaker": "jie",
+        "mode": "dialogue",
+        "mouth_visible": true,
+        "others_quiet": true,
+        "framing": "face"
+      },
+      {
+        "shot_id": "s4",
+        "role": "揭示",
+        "scene": "counter",
+        "cast": [],
+        "expression": "不露脸，只见姐姐的手在画边停稳。",
+        "delivery": "无人说话，不放旁白。",
+        "transition": "按红格布位置接回中近景，手机提示音暗示收到回复。",
+        "speaker": "",
+        "mode": "insert",
+        "framing": "insert"
+      },
+      {
+        "shot_id": "s5",
+        "role": "回应",
+        "scene": "counter",
+        "cast": [
+          "jie",
+          "di"
+        ],
+        "expression": "姐姐眼神变软，弟弟笑而不语。",
+        "delivery": "先读“爸说”，慢半拍，再带笑读完，不模仿爸爸。",
+        "transition": "筷子落下后保持画面，淡出。",
+        "speaker": "jie",
+        "mode": "dialogue",
+        "mouth_visible": true,
+        "others_quiet": true,
+        "framing": "face"
+      }
+    ],
+    "core_id": "teaching-check"
+  },
+  "design_approval": null,
+  "viewing": null
+}

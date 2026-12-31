@@ -1,11 +1,22 @@
 ---
 name: process-first-video-director
-description: Develop practical short videos from recurring audience problems, real evidence and visible process steps. Use for topic selection, storyboards, bilingual natural dialogue and captions, reference-driven video prompts, truthful publishing checks, and turning verified content into reusable knowledge assets. Not a video generator or a guarantee of reach, revenue, or rights clearance.
+description: Use when writing, revising or reviewing a complete short-video story, scene, dialogue, voiceover or shot-by-shot script from one audience message and visible evidence. Use for topic selection, storyboards, bilingual natural dialogue and captions, reference-driven video prompts, truthful publishing checks, and turning verified content into reusable knowledge assets. Not a video generator or a guarantee of reach, revenue, or rights clearance.
 ---
 
 # Process-first video director
 
 Produce a useful answer that can be seen in the footage, not a slogan that could fit any business. A viewer should leave with a concrete decision, useful check, or repeatable action. Keep each video useful on its own, then connect it to a growing question-and-answer library.
+
+## Mandatory: one message → whole story → visible reason → shot list → script
+
+**中文任务先读 [完整编导流程](references/story-first.zh-CN.md)，再看[五镜示范](examples/story-dumplings.zh-CN.md)。** Do not stop at the README. These production rules supersede earlier optional planning examples.
+
+1. Write the single thing the audience should understand, in one line. Separate verified facts from assumptions and illustrative actions.
+2. Tell a complete story in prose **before** numbering shots: character, goal, obstacle, decision and consequence. For a real tutorial follow the actual attempt and correction. Never invent a customer or testimonial.
+3. Embed the point in a visible action that changes the decision. Delete the slogan: the viewer must still understand. Delete that action: the ending should no longer make sense. Revise until both are true.
+4. Work backwards to a shot list and a full script. For every shot specify scene (time, place, light, props), cast and continuity, expression and reaction, action, camera, exact words, speaker, tone and pause, background sound, captions, disclosure and transition. Mark silent inserts explicitly. Show the person a readable design.
+5. **Stop before generation** until the owner approves this exact design and audio mode. For character dialogue the visible speaker speaks naturally on camera, one line at a time; others react silently. No substitution with voiceover. Prop inserts have no speech. Use narration only when planned as narration. Time subtitles to observed speech, not the estimated shot boundaries.
+6. Use [production checks](references/story-checks.md) and scripts/story_gate.py for design, pre-render and final review. Older planning checks are not sufficient. Watch through silently and with sound. Verify who speaks, other mouths, rhythm, actions, literal words, subtitles and their meaning line by line. State what was not independently transcribed. Fix the failing beat and recheck the whole cut. Generation approval is not publication approval.
 
 ## 1. Decide the job before describing shots
 
@@ -45,17 +56,14 @@ Never claim a video, publication, sale, shipping event, tested conversion improv
 
 After actual production, archive verified transcript, evidence IDs and timestamps, source rights, public version (if authorized), problem solved and limits, question tags, and repeatable action. Group recurring problems across cases rather than regenerating identical content. Use actual analytics and questions to improve one significant variable at a time. Unknown metrics stay unknown; reuse means actual subsequent use, not a hypothetical one.
 
-## Optional offline structural check
+## Offline production checks
 
-Copy examples/record-template.json and fill your own plan. See [record fields](references/record-format.md). Run:
+Copy [a full plan](examples/story-dumplings.json) privately. See [record fields](references/record-format.md) and [director reference](references/evidence-first-story.md). Check in order, stopping for missing approvals or evidence:
 
 ~~~sh
-python3 scripts/validate_record.py plan.json
-python3 scripts/validate_record.py plan.json --release-check
+python3 scripts/story_gate.py plan.json
+python3 scripts/story_gate.py plan.json --render-check
+python3 scripts/story_gate.py plan.json --release-check --media local.mp4
 ~~~
 
-The first catches malformed records and common evidence/timing mistakes; declaring a record published automatically triggers the same stricter checks as the second, which requires reported review states and cleared referenced rights. Neither plays media, verifies URLs, validates ownership, guarantees quality, nor authorizes publication. Keep private source data outside this distributable skill.
-
-## Additional director preflight (v0.1.2)
-
-For new mobile stories, inspect the three fictional director examples in examples/, add the director extension and run python3 scripts/validate_director.py plan.json. The optional checker verifies chronological story points, proof-led openings, purpose/metric match, stable object states, generation-only free attempt budget, individual spoken windows, and review declarations. Original schema 1 remains unchanged. Use --release-check only with actual fully reviewed media. Both tools check structured declarations, not media, rights or publishing. See [the director reference](references/evidence-first-story.md).
+Archives built with the old schema remain readable for planning. Migrate them to the full story record before rendering or release. The media check requires a trusted local file, independent file facts, FFmpeg and FFprobe. Do not include private records in the distributed skill.

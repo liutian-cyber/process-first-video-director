@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.4 · Story before shots
+
+- One audience takeaway, a complete causal story and a visible decision before shot planning. Original fictional five-shot bilingual-workflow example with readable Chinese script.
+- Revision-bound design approval, distinct speech modes, per-line review with local artifact checks and 30 new synthetic tests. Draft checks are not render or publication consent. No live media, private source or external service included.
+
 ## v0.1.3 — artifact handoff and actual local decode
 
 - Added a provider-neutral recovery guide for original-file retrieval, independently comparing sender expectations, and mailbox/message deduplication.

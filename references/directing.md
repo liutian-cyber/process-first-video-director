@@ -14,7 +14,7 @@ An effective first frame is a meaningful detail: compare two product variants, s
 | Caption | Same meaning, synchronized after actual playback. |
 | Continuity | Identical prop, scale, hands, clothing, face, setting, screen direction and light. |
 
-Make an internal shot budget, usually 3–5 simple beats in 15–25 seconds. Favor useful cuts over repeated rapid lens moves. Speaking on camera needs a clear visible mouth; a hand close-up can use voiceover instead of simultaneously demanding lip sync. Let a speaker breathe. A starting point for English is 125–150 words/minute with silence for demonstration; measure actual recording rather than assuming word count guarantees timing.
+Make an internal shot budget, usually 3–5 simple beats in 15–25 seconds. Favor useful cuts over repeated rapid lens moves. Speaking on camera needs a clear visible mouth; in dialogue mode keep a hand close-up speech-free. Only an explicitly narration-led video may use voiceover over a demonstration. See [story checks](story-checks.md). Let a speaker breathe. A starting point for English is 125–150 words/minute with silence for demonstration; measure actual recording rather than assuming word count guarantees timing.
 
 ## Tool prompt construction
 

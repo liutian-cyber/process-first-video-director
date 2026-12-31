@@ -189,6 +189,10 @@ def main():
         obj=json.loads(args.record.read_text(encoding="utf-8"))
         effective_release=release_required(obj,args.release_check)
         errors,warnings=validate(obj,effective_release)
+        if isinstance(obj,dict) and ('storyboard' in obj or effective_release or obj.get('stage')=='reviewed'):
+            import story_gate
+            errors=story_gate.check(obj,'review' if effective_release else 'plan',check_file=True)
+            warnings.append("Draft validation alone does not permit rendering. For render or media checks use story_gate.py.")
     except (OSError,UnicodeError,ValueError,TypeError,KeyError,OverflowError) as exc:
         errors,warnings=[f"invalid input: {exc}"],[]
     print(json.dumps({"mode":"release-declaration-preflight" if effective_release else "planning-preflight","status":"fail" if errors else "pass","errors":errors,"warnings":warnings,
