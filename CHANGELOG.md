@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.3 — artifact handoff and actual local decode
+
+- Added a provider-neutral recovery guide for original-file retrieval, independently comparing sender expectations, and mailbox/message deduplication.
+- Added a local byte, SHA-256, geometry, duration, audio-presence and full-decode verifier plus nine synthetic local video tests. Original declaration tests are unchanged.
+- Content review (including exact lip sync), rights and authorization remain separate; no source video, account data, private references or model weights are bundled.
+
+
 ## v0.1.2 — director preflight, 2026-12-29
 
 - Added an independent optional director extension and validator without changing the original schema-1 validator.

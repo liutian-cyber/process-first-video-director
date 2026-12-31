@@ -1,6 +1,6 @@
 # Process-first Video Director
 
-**Public starter v0.1.2 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
+**Public starter v0.1.3 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
 
 A compact, industry-neutral workflow for planning short videos as reusable answers to audience questions. Start with a real problem, show the process that answers it, check every claim and its right to be shown, and keep the transcript/evidence so the next answer builds on the last.
 
@@ -15,18 +15,19 @@ Why: past draft workflows exposed weaknesses in process clarity, continuity, nat
 
 This is an independent workflow informed by publicly available research, not affiliated with or endorsed by the creator cited in NOTICE or by the referenced tool/repository owners. Always manually inspect actual generated output and verify evidence and permissions before use.
 
-Examples are fictional teaching plans, not customer orders or actual restaurant diagnoses. The validator is a local preflight only: no media recognition, URL downloads, rights verification, uploads, tracking or publication actions.
+Examples are fictional teaching plans, not customer orders or actual restaurant diagnoses. The declaration validators remain local structural preflights. The new optional local verifier checks exact expected bytes, hash, dimensions, duration and full decoding of already obtained media; it does not download URLs, establish rights or approve content. No tracking or publication actions.
 
 - [中文说明](README.zh-CN.md)
 - [Directing guide](references/directing.md)
 - [Examples](references/examples.md)
+- [Artifact recovery and local verification](references/artifact-handoff.md)
 - [Review, release and reuse](references/review-and-reuse.md)
 - [Record fields](references/record-format.md)
 - [Source notes](NOTICE)
 
 Run tests: python3 -m unittest discover -s tests -v.
 
-The original text and validator are released under Apache-2.0; see LICENSE and NOTICE. No third-party scripts, videos, model weights, media or business source code are included. The first public edition is distributed in a dedicated branch, separately from the game-release skill. The original 21 schema tests and 30 added director-behavior tests cover record structure and declarations, not actual video or platform verification.
+The original text and validator are released under Apache-2.0; see LICENSE and NOTICE. No third-party scripts, videos, model weights, media or business source code are included. The first public edition is distributed in a dedicated branch, separately from the game-release skill. The original 51 declaration tests remain; nine added synthetic local video-file tests cover exact-byte and real decoder checks. Actual content and platform approval remain independent.
 
 ## New in v0.1.2
 
