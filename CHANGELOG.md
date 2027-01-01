@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.6 · One topic to a tested direction
+
+- Added comparable low-follower research with evidence limits, daily volumes, suggested weekly lanes, an explicit recurring-cast decision, a five-second opening test and a payoff based on an observable reversal. Includes a fictional seven-day schedule and five fully specified shots. Editorial guidance only; unchanged schemas, scripts and approval requirements.
+
 ## v0.1.5 · Product decisions and shot continuity
 
 - Require an evidence-backed product decision, a concrete cost of misunderstanding, matched state at each cut and independently usable shot prompts. Added bilingual editorial guidance, optional effects checks and a fictional five-shot ceramics example. No new download, media generation, publishing permission, schema change or change to the automated validators.

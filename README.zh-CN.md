@@ -1,8 +1,10 @@
 # 过程型短视频编导 Skill
 
-**v0.1.5 公开基础版。工具用于策划与结构预检，不生成或发布成片，不保证收入。**
+**v0.1.6 公开基础版。工具用于策划与结构预检，不生成或发布成片，不保证收入。**
 
-**本版新增**：[从商品事实到单镜提示词](references/product-to-shot.zh-CN.md)与[五镜示范《还有一个呢？》](examples/decision-cut.zh-CN.md)。写清产品、冲突代价与相邻动作，每镜可单独复制。属于审稿要求，不冒充自动验片。
+**从一个主题开始**：[找同类低粉爆款、选方向、排每天几条](references/topic-to-series.zh-CN.md) → [七天选题与逐秒试稿](examples/one-topic-week.zh-CN.md)。固定人物先确认；前五秒给线索，中段核实并反转，结尾扣题。研究由具备访问条件的助手执行，不附爬虫，不编留存。
+
+**沿用**：[从商品事实到单镜提示词](references/product-to-shot.zh-CN.md)与[五镜示范《还有一个呢？》](examples/decision-cut.zh-CN.md)。写清产品、冲突代价与相邻动作，每镜可单独复制。属于审稿要求，不冒充自动验片。
 
 把一条视频做成可以反复利用的有用答案，而不是孤立的广告。先找受众真正会遇到的问题，展示解决它的过程，核对每条事实和素材权利，再保存可复用的字幕、证据指针和复盘记录。适用于代购、餐饮点评、手工教学、服务介绍和软件教程等场景。
 
@@ -10,7 +12,7 @@
 
 ## 使用
 
-1. 先看[中文编导法](references/story-first.zh-CN.md)和[《给你留四个》完整五镜脚本](examples/story-dumplings.zh-CN.md)。只写文案可直接采用，无需付费。
+1. 先按上方流程选定方向，再看[中文编导法](references/story-first.zh-CN.md)和[《给你留四个》完整五镜脚本](examples/story-dumplings.zh-CN.md)。只写文案可直接采用，无需付费。
 2. 新项目按[示例记录](examples/story-dumplings.json)填写，先确认主信息和完整故事，再逐镜填写场景、人物、表情、动作、台词、背景音与转场。
 3. 用 python3 scripts/story_gate.py 记录.json 核对草案。批准该版设计后加 --render-check，完整审片后改用 --release-check --media 本地原片.mp4。细则见[检查说明](references/story-checks.md)。
 4. 旧检查只做计划参考；测试不代替看听、授权或发布。

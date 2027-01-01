@@ -1,5 +1,7 @@
 # Story-first production record · v0.1.4
 
+First apply the [series and retention review](topic-to-series.md). The research, recurring cast decision, first five seconds and midpoint turn require editorial checks. Existing validators do not measure retention or verify those choices.
+
 Write the **one message**, a complete prose story, the action that carries the message and the resulting decision, then derive a shootable script. Removing the slogan should leave the meaning intact; removing the evidence beat should break the payoff. Real demonstrations can use an honest problem, attempt, correction and result instead of invented drama. Do not turn references into reusable footage by assumption.
 
 Use [the filled draft](../examples/story-dumplings.json) as the schema. A legacy record may be planned as before but is not a production pass. Keep the normal evidence, rights and disclosure rules. Use a private working copy for any real source and approval references.

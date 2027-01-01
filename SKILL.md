@@ -1,13 +1,19 @@
 ---
 name: process-first-video-director
-description: Use when writing, revising or reviewing a complete short-video story, scene, dialogue, voiceover or shot-by-shot script from one audience message and visible evidence. Use for topic selection, storyboards, bilingual natural dialogue and captions, reference-driven video prompts, truthful publishing checks, and turning verified content into reusable knowledge assets. Not a video generator or a guarantee of reach, revenue, or rights clearance.
+description: Use when writing, revising or reviewing a complete short-video story, scene, dialogue, voiceover or shot-by-shot script from one audience message and visible evidence. Use for researching low-follower breakout posts, weekly series outlines and daily cadence, recurring cast approval, five-second hooks, narrative turns, topic selection, storyboards, bilingual natural dialogue and captions, reference-driven video prompts, truthful publishing checks, and turning verified content into reusable knowledge assets. Not a video generator or a guarantee of reach, revenue, or rights clearance.
 ---
 
 # Process-first video director
 
 Produce a useful answer that can be seen in the footage, not a slogan that could fit any business. A viewer should leave with a concrete decision, useful check, or repeatable action. Keep each video useful on its own, then connect it to a growing question-and-answer library.
 
-## Mandatory: one message → whole story → visible reason → shot list → script
+## Mandatory start: one topic → evidence → directions and daily schedule → character decision
+
+**中文入口：只需一个主题。先执行[低粉爆款调研与七天大纲](references/topic-to-series.zh-CN.md)，再执行下方故事与分镜要求。** 用同类小号与普通帖对照，缺证不编。给每天几条、分几个方向、推荐理由与今天的选题。按已定方向做，需固定人物先确认。今天的提示词从完整故事开始：开头 5 秒有钩子和线索，中段用可见事实反转，结尾回应主题。未经确认不生成、不发布。[逐镜试稿](examples/one-topic-week.zh-CN.md)。
+
+Follow [topic-to-series](references/topic-to-series.md) first. Use the available tools to check comparable clips and ordinary posts; distinguish measured reach from hypotheses. Recommend lanes and daily counts. Respect a settled direction. Confirm recurring cast before locking it. Today's prompt starts with its story, then a five-second hook breakdown, evidence-based midpoint turn, outcome and detailed per-shot instructions. Skip redundant research for a narrow edit to an already researched plan; do not silently change direction. These requirements take priority over older optional examples.
+
+## Mandatory after direction: one message → whole story → visible reason → shot list → script
 
 **中文任务先读 [完整编导流程](references/story-first.zh-CN.md)，再看[五镜示范](examples/story-dumplings.zh-CN.md)。** Do not stop at the README. These production rules supersede earlier optional planning examples.
 
@@ -38,7 +44,7 @@ If the user wants a real case and footage cannot be accessed, don't substitute a
 
 ## 2. Turn the process into a visual narrative
 
-For evidence-first mobile shorts, consult [story and director preflight](references/evidence-first-story.md). Choose one audience decision and one measurement purpose; a standalone answer is more important than a fixed plot or high cut count. A checked real result may be the opening visual, otherwise open with a specific question or openly labeled illustration. Use a dramatic turn only when it clarifies the decision.
+For evidence-first mobile shorts, consult [story and director preflight](references/evidence-first-story.md). Choose one audience decision and one measurement purpose; a standalone answer is more important than a fixed plot or high cut count. A checked real result may be the opening visual, otherwise open with a specific question or openly labeled illustration. Give the midpoint a meaningful turn: a documented discovery or correction counts; never force theatrical conflict.
 
 Start with a concrete problem or an action that makes the problem apparent. Show progressively useful steps; when there is a result, show what can actually be observed. End with one actionable takeaway or honest next step.
 
