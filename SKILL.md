@@ -18,6 +18,12 @@ Produce a useful answer that can be seen in the footage, not a slogan that could
 5. **Stop before generation** until the owner approves this exact design and audio mode. For character dialogue the visible speaker speaks naturally on camera, one line at a time; others react silently. No substitution with voiceover. Prop inserts have no speech. Use narration only when planned as narration. Time subtitles to observed speech, not the estimated shot boundaries.
 6. Use [production checks](references/story-checks.md) and scripts/story_gate.py for design, pre-render and final review. Older planning checks are not sufficient. Watch through silently and with sound. Verify who speaks, other mouths, rhythm, actions, literal words, subtitles and their meaning line by line. State what was not independently transcribed. Fix the failing beat and recheck the whole cut. Generation approval is not publication approval.
 
+### Required handoff for a prompt or revision / 提示词交付硬要求
+
+**写视频提示词、商品短剧或改稿时必须先读[商品与逐镜交付](references/product-to-shot.zh-CN.md)。** 先讲清产品与限制，让一个有代价的冲突推动选择。依照[虚构示范](examples/decision-cut.zh-CN.md)，每镜交付可单镜复制的完整指令；核对服装、道具、动作、表情、声音与前后帧。不以“同上”代替可执行细节。纯教程不编剧情，特效仅按题材选用。
+
+For every prompt or revision, follow [product-to-shot review](references/product-to-shot.md). Do not hand off a numbered outline as a prompt. Bind the exact offer and cost of a wrong choice to an observable decision. Supply a contiguous timeline and independently usable shot blocks, including opening and ending states, movements, reactions, sound, post text and cut. Reject disconnected product plugs, prop jumps, missing restrictions and rushed last words. This is editorial review, not an automated check or permission to render.
+
 ## 1. Decide the job before describing shots
 
 Identify the audience, situation, recurring problem, consequence, useful action, and limits of the answer. Use actual questions or observed friction when available. If demand is only an idea, label it a hypothesis. Choose one task per short; don't promise results you cannot verify.

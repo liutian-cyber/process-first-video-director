@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.5 · Product decisions and shot continuity
+
+- Require an evidence-backed product decision, a concrete cost of misunderstanding, matched state at each cut and independently usable shot prompts. Added bilingual editorial guidance, optional effects checks and a fictional five-shot ceramics example. No new download, media generation, publishing permission, schema change or change to the automated validators.
+
 ## v0.1.4 · Story before shots
 
 - One audience takeaway, a complete causal story and a visible decision before shot planning. Original fictional five-shot bilingual-workflow example with readable Chinese script.

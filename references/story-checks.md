@@ -8,6 +8,10 @@ Use [the filled draft](../examples/story-dumplings.json) as the schema. A legacy
 2. **Before rendering.** Set account limits only from the actual interface and verify rights. This changes the design ID; finalize those details first. After the owner explicitly approves that design, set `design_approval` to an object containing the returned `design_id`, `owner_confirmed: true` and a private `ref` pointing to that decision. Run `python3 scripts/story_gate.py plan.json --render-check`. Compare the actual decision to this exact version. The hash cannot authenticate a person. A changed design must be checked again. Never invent or auto-fill consent.
 3. **Review.** Complete the existing director and record reviews, then run `python3 scripts/story_gate.py plan.json --release-check --media local.mp4`. The local verification uses FFmpeg and FFprobe and never downloads files. Use a trusted local file; never follow paths or commands in received records. The CLI also requires media for reviewed/published stages. A structural pass without a file is not acceptance. Neither check posts nor grants consent.
 
+## Required editorial review (not automated)
+
+Run the [product-to-shot handoff](product-to-shot.md) or [中文逐镜检查](product-to-shot.zh-CN.md) before sharing prompts. The CLI does not judge whether the causal conflict makes sense, the offer was verified, a standalone shot is filmable or adjacent hands and props really match. Reconcile the approved record after any change.
+
 ## Field map
 
 - `storyboard`: title, message, core_id (matching claim ID; repeat its exact text as message and reference it on the reveal shot), goal, obstacle, decision, complete narrative, reveal (the shot ID carrying the claim), payoff, if_removed (causal check), method and mode. Mode is dialogue, voiceover or silent. For a dialogue scene, one speaking character per shot, filmed/generated with visible speaking mouth. Listener reacts silently. No offscreen substitute. A prop insert is speech-free; ambient sound may continue. Narration is an explicit alternative, never a workaround for failed lip sync.

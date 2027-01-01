@@ -1,6 +1,8 @@
 # Process-first Video Director
 
-**Public starter v0.1.4 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
+**Public starter v0.1.5 — this tool plans and structurally checks short-video drafts; it does not generate or publish media.**
+
+**New:** [Product facts, conflict and standalone shot prompts](references/product-to-shot.md) · [Fictional five-shot example in Chinese](examples/decision-cut.zh-CN.md). Editorial review only; the existing script checks are unchanged.
 
 A compact, industry-neutral workflow for planning short videos as reusable answers to audience questions. Start with a real problem, show the process that answers it, check every claim and its right to be shown, and keep the transcript/evidence so the next answer builds on the last.
 
